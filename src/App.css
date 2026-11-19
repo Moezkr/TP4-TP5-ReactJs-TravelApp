@@ -1,0 +1,55 @@
+.custom-header {
+  background: linear-gradient(135deg, #e91e63, #c2185b) !important;
+}
+
+.btn-pink {
+  background-color: #e91e63;
+  border-color: #e91e63;
+  color: #ffffff;
+}
+
+.btn-pink:hover {
+  background-color: #d81b60;
+  border-color: #d81b60;
+  color: #ffffff;
+}
+
+.btn-outline-pink {
+  color: #e91e63;
+  border-color: #e91e63;
+}
+
+.btn-outline-pink:hover {
+  background-color: #e91e63;
+  border-color: #e91e63;
+  color: #ffffff;
+}
+
+.bg-pink {
+  background-color: #e91e63 !important;
+}
+
+.destination-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.description-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.home-hero {
+  height: calc(100vh - 70px);
+  overflow: hidden;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('/images/home.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 180px;
+}
